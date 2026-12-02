@@ -17,6 +17,17 @@
   <a href="https://github.com/lumoraaaa/lumora-workspace/blob/main/docs/README.md">Tài liệu kỹ thuật</a>
 </p>
 
+<p align="center">
+  <img src="./assets/tech/nextdotjs.svg" alt="Next.js" title="Next.js" width="52" height="52" />
+  <img src="./assets/tech/react.svg" alt="React" title="React" width="52" height="52" />
+  <img src="./assets/tech/typescript.svg" alt="TypeScript" title="TypeScript" width="52" height="52" />
+  <img src="./assets/tech/nestjs.svg" alt="NestJS" title="NestJS" width="52" height="52" />
+  <img src="./assets/tech/prisma.svg" alt="Prisma" title="Prisma" width="52" height="52" />
+  <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="52" height="52" />
+  <img src="./assets/tech/redis.svg" alt="Redis" title="Redis" width="52" height="52" />
+  <img src="./assets/tech/docker.svg" alt="Docker" title="Docker" width="52" height="52" />
+</p>
+
 ## Sản phẩm
 
 Lumora kết nối khách hàng với studio chụp ảnh qua một luồng đặt lịch trực tuyến. Khách xem gói chụp, chọn khung giờ, thanh toán và theo dõi album sau buổi chụp. Nhiếp ảnh gia có không gian làm việc riêng; quản trị viên quản lý lịch, dịch vụ, nội dung website và hoạt động studio.
